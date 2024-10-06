@@ -1,1 +1,1 @@
-Welcome to the survivor-io-wiki wiki!
+Welcome to the survivor-io-wiki!
